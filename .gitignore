@@ -1,5 +1,4 @@
 # compiled output
-.env
 /dist
 /node_modules
 
@@ -28,15 +27,14 @@ lerna-debug.log*
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 
 # Project settings
-.env
 .env.main
 
 .idea/
 Gateway/
+config.bat
